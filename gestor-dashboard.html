@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1,minimum-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body id="pagina-gestor">
+    <header>
+        <nav>
+            <a class="logo" href="index.html" ><img src="img/logo.png" alt=""></a>
+            <section class="mobile-menu">
+                <section class="line1"></section>
+                <section class="line2"></section>
+                <section class="line3"></section>
+            </section>
+            <ul class="nav-list" id="name_user"></ul>
+        </nav>
+    </header>
+    <main>
+        <section class="corpo">
+
+            <h1>Conheça um pouco dos nossos projetos</h1>
+
+            <h2>Atividade em escolas</h2>
+
+            <section class="blog-introducao">
+                <section>
+                    <p>Nosso projeto de educação sobre cuidados animais teve um dia marcante na Escola Municipal Vida e Natureza, em São Paulo. Chegamos cedo, montamos banners informativos e preparamos atividades lúdicas para alunos do ensino fundamental. Durante a palestra, abordamos guarda responsável, a importância da castração e prevenção de maus-tratos. As crianças participaram ativamente, fazendo perguntas e compartilhando experiências com seus pets. Distribuímos folhetos sobre direitos dos animais e orientações de cuidado. O dia terminou com jogos educativos e um mural de compromissos, onde cada criança prometeu cuidar melhor de seus animais. Foi um momento de aprendizado e empatia que deixou todos mais conscientes sobre proteger e respeitar os animais.</p>
+                    <img src="/img/projeto1" alt="">
+                    
+                </section>
+                <p>Contagem do botão 1: <span id="cont_btn1_voluntario"></span></p>
+
+            </section>
+            <section id="dados"></section>
+
+            <h2>Atividade na Avenida Paulista</h2>
+
+            <section class="blog-introducao2">
+                <section>
+                    <img src="/img/projeto2" alt="">
+                    <p>Nosso projeto teve início em um domingo, na Avenida Paulista, em um evento realizado com patrocínio do Ministério do Meio Ambiente. Montamos os espaços de convivência, área informativa e ponto de orientação sobre vacinação, castração e posse responsável. O evento reuniu famílias, estudantes, ciclistas e pessoas que passavam pela avenida naquele dia. Ao final da ação, 27 animais foram adotados — entre cães e gatos — todos com termo de responsabilidade assinado e acompanhamento posterior da nossa equipe. Esse projeto continua sendo realizado regularmente para promover adoções conscientes e seguras.</p>
+                </section>
+                <a href="#" class="blog-btn" >Saiba Mais</a>
+            </section>
+            <p>Contagem do botão 2: <span id="cont_btn2_voluntario"></span></p>
+        </section>
+    </main>
+    <footer>
+        <section class="footer">
+
+            <section class="footer-conteudo">
+                <section class="footer-logo-social">
+                    <a class="footer-logo" href="index.html"><img src="/img/logo.png" alt=""></a>
+            
+                    <section class="footer-social" id="footer-social-media">
+                    
+                        <a href="footer-icone" class="footer-link">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="footer-icone" class="footer-link">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="footer-icone" class="footer-link">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </section>
+                </section>
+            
+
+                <ul class="footer-list">
+                    <li>
+                        <h3>Links</h3>
+                    </li>
+                    <li>
+                        <a href="sobre.html" class="footer-link">Historia</a>
+                    </li>
+                    <li>
+                        <a href="blog.html" class="footer-link">Blog</a>
+                    </li>
+                    <li>
+                        <a href="login.html" class="footer-link" onclick="localStorage.setItem('login_tipo','voluntario')">Ser Voluntário</a>
+                    </li>
+                    <li>
+                        <a href="login.html" class="footer-link" onclick="localStorage.setItem('login_tipo','gestor')">Gestor</a>
+                    </li>
+                    <li>
+                        <a href="doacoes.html" class="footer-link">Doações</a>
+                    </li>
+                </ul>
+            </section>
+            <section class="footer-copy">
+                &#169
+                2025 Todos os direitos reservados
+            </section>
+        </section>
+
+
+    </footer>
+    <script src="script.js" defer>  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Entrar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+
+<body class="body-form">
+
+<section class="container-form">
+  
+  <img src="/img/mostarda_gatao.jpg" alt="">
+
+  <section class="form">
+    <form id="loginForm">
+
+      <section class="form-header-login">
+        <h1>Faça seu login</h1>
+        <section class="login-btn">
+          <button type="button" onclick="window.location.href='entrar.html'">Cadastre-se</button>
+        </section>
+      </section>
+
+      <section class="login-input-group">
+        <div class="login-input-box">
+          <label for="email_id">Email</label>
+          <input type="email" id="email_id" placeholder="Digite seu Email" required>
+        </div>
+
+        <div class="login-input-box">
+          <label for="password_id">Senha</label>
+          <input type="password" id="password_id" placeholder="Digite sua senha" required>
+        </div>
+      </section>
+
+      <button type="submit" class="login-continue-btn">Entrar</button>
+
+    </form>
+
+    <p id="loginError" style="color:red; display:none;">Email não encontrado. Cadastre-se primeiro.</p>
+
+  </section>
+
+</section>
+
+<script src="script.js" defer></script>
+</body>
+</html>

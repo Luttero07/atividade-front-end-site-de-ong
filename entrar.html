@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Entrar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body class="body-form">
+    <section class="container-form">
+        
+            <img src="/img/mostarda_gatao.jpg" alt="">
+    
+        <section class="form">
+            <form action="#">
+                <section class="form-header">
+                    <h1>Cadastre-se</h1>
+                    <section class="login-btn">
+                        <button><a href="login.html">Login</a></button>
+                    </section>
+                </section>
+
+                <section class="input-group">
+                    <section class="input-box">
+                        <label for="firstname">Primeiro nome <br>
+                            <input type="text" name="firstname" id="firstname_id" placeholder="Digite seu primeiro nome" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="secondname">Sobrenome <br>
+                            <input type="text" name="secondname" id="secondname_id" placeholder="Digite seu sobrenome" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="email">Email <br>
+                            <input type="email" name="email" id="email_id" placeholder="Digite seu Email" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="cpf">CPF <br>
+                            <input type="text" name="cpf" id="cpf_id" placeholder="Digite seu CPF" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="telefone">Telefone <br>
+                            <input type="tel" name="telefone" id="telefone_id" placeholder="(xx) xxxx-xxxx" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="data-nasc">Data de nascimento <br>
+                            <input type="date" name="data-nasc" id="data-nasc_id" placeholder="Digite sua data de nascimento" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="cep">CEP <br>
+                            <input type="text" name="cep" id="cep_id" placeholder="Digite seu CEP" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="endereco">Endereço <br>
+                            <input type="text" name="endereco" id="endereco_id" placeholder="Digite seu endereco" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="cidade">Cidade <br>
+                            <input type="text" name="cidade" id="cidade_id" placeholder="Digite seu cidade" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="estado">Estado <br>
+                            <input type="text" name="estado" id="estado_id" placeholder="Digite seu estado" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="password">Senha <br>
+                            <input type="password" name="password" id="password_id" placeholder="Digite sua senha" required>
+                        </label>
+                    </section>
+
+                    <section class="input-box">
+                        <label for="confirm-password">Confirme sua senha <br>
+                            <input type="password" name="confirm-password" id="confirm-password_id" placeholder="Digite sua senha" required>
+                        </label>
+                    </section>
+                </section>
+
+                <section class="genero-inputs">
+                    <section class="genero-titulo">
+                        <h6>Gênero</h6>
+                    </section>
+                    <section class="genero-grupo">
+
+                        <section class="genero-input">
+                            <label for="feminino">Feminino
+                                <input type="radio" name="genero" id="feminino_id">
+                            </label>
+                        </section>
+
+                        <section class="genero-input">
+                            <label for="masculino">Maculino
+                                <input type="radio" name="genero" id="masculino_id">
+                            </label>
+                        </section>
+
+                        <section class="genero-input">
+                            <label for="outro">Outro
+                                <input type="radio" name="genero" id="outro_id">
+                            </label>
+                        </section>
+
+                        <section class="genero-input">
+                            <label for="none">Prefiro não dizer
+                                <input type="radio" name="genero" id="none">
+                            </label>
+                        </section>
+                    </section>
+
+                    <button type="submit" class="continue-btn" id="submitbtn">Continuar</button>
+                </section>
+            </form>
+        </section>
+    </section>
+    <script src="script.js" defer></script>
+</body>
+</html>
